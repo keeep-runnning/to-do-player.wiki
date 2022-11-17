@@ -126,7 +126,7 @@ module.exports = {
     - corejs는 폴리필을 제공한다.
   - preset-env가 target 웹 브라우저 환경에 맞게 필요한 corejs(폴리필)을 추가(import)한다.
 
-#### react-env 설정하기
+#### preset-react 설정하기
 
 ```js
 module.exports = {
