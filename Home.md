@@ -1,7 +1,5 @@
 ## 📝 개발 일지
 
-개발하면서 **공부한 내용**, **만났던 문제** 및 **문제 해결을 위해 노력했던 과정**을 정리했습니다.
-
 - [React 개발 환경 직접 설정하기: Webpack](https://github.com/keeep-runnning/fps/wiki/React-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%A7%81%EC%A0%91-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0:-Webpack)
 - [React 개발 환경 직접 설정하기: Babel](https://github.com/keeep-runnning/fps/wiki/React-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%A7%81%EC%A0%91-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0:-Babel)
 - [React 개발 환경 직접 설정하기: Webpack Dev Server, HMR](https://github.com/keeep-runnning/fps/wiki/React-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%A7%81%EC%A0%91-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0:-Webpack-Dev-Server,-HMR)
