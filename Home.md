@@ -20,7 +20,7 @@
 
 - [Vercel로 배포 후 루트가 아닌 페이지에서 새로고침 시 404 페이지가 표시되는 문제 해결](https://github.com/keeep-runnning/fps/wiki/Vercel%EB%A1%9C-%EB%B0%B0%ED%8F%AC-%ED%9B%84-%EB%A3%A8%ED%8A%B8%EA%B0%80-%EC%95%84%EB%8B%8C-%ED%8E%98%EC%9D%B4%EC%A7%80%EC%97%90%EC%84%9C-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EC%8B%9C-404-%ED%8E%98%EC%9D%B4%EC%A7%80%EA%B0%80-%ED%91%9C%EC%8B%9C%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 
-- [시간, 분, 초를 입력받는 폼(form) 작성하기](https://github.com/keeep-runnning/fps/wiki/%EC%8B%9C%EA%B0%84,-%EB%B6%84,-%EC%B4%88%EB%A5%BC-%EC%9E%85%EB%A0%A5%EB%B0%9B%EB%8A%94-%ED%8F%BC(form)-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+- [시간, 분, 초를 묶어서 입력받는 폼(form) 작성하기](https://github.com/keeep-runnning/fps/wiki/%EC%8B%9C%EA%B0%84,-%EB%B6%84,-%EC%B4%88%EB%A5%BC-%EB%AC%B6%EC%96%B4%EC%84%9C-%EC%9E%85%EB%A0%A5%EB%B0%9B%EB%8A%94-%ED%8F%BC(form)-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
 ### old
 
