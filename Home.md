@@ -22,6 +22,8 @@
 
 - [시간, 분, 초를 묶어서 입력받는 폼(form) 작성하기](https://github.com/keeep-runnning/fps/wiki/%EC%8B%9C%EA%B0%84,-%EB%B6%84,-%EC%B4%88%EB%A5%BC-%EB%AC%B6%EC%96%B4%EC%84%9C-%EC%9E%85%EB%A0%A5%EB%B0%9B%EB%8A%94-%ED%8F%BC(form)-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
+- [Context로 prop drilling 개선하기](https://github.com/keeep-runnning/fps/wiki/Context%EB%A1%9C-prop-drilling-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
+
 ### old
 
 - [form에서 여러 field 검증하기(with react hook form)](https://github.com/keeep-runnning/fps/wiki/form%EC%97%90%EC%84%9C-%EC%97%AC%EB%9F%AC-field-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0(with-react-hook-form))
