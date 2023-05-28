@@ -26,6 +26,8 @@
 
 - [error boundary로 rendering 과정에서 발생하는 에러 처리하기](https://github.com/keeep-runnning/to-do-player/wiki/error-boundary%EB%A1%9C-rendering-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
 
+- [타이머 refactoring](https://github.com/keeep-runnning/to-do-player/wiki/%ED%83%80%EC%9D%B4%EB%A8%B8-refactoring)
+
 ### old
 
 - [form에서 여러 field 검증하기(with react hook form)](https://github.com/keeep-runnning/fps/wiki/form%EC%97%90%EC%84%9C-%EC%97%AC%EB%9F%AC-field-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0(with-react-hook-form))
